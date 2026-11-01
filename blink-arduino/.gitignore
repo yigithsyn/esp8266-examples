@@ -1,0 +1,15 @@
+# Arduino build output
+build/
+*.elf
+*.hex
+*.bin
+
+# Local editor and IDE settings
+.vscode/
+.idea/
+.arduinoIDE/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
