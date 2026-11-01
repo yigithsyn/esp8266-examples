@@ -3,9 +3,11 @@
 
 # Hello World Example
 
-Starts a FreeRTOS task to print "Hello World".
+Starts a FreeRTOS task to print "Hello World", shows chip information, and
+restarts the chip in a loop.
 
-(See the README.md file in the upper level 'examples' directory for more information about examples.)
+This project is part of the [esp8266-examples](../README.md) collection and is
+built with ESP-IDF.
 
 ## How to use example
 
@@ -16,12 +18,19 @@ Select the instructions depending on Espressif chip installed on your developmen
 - [ESP32 Getting Started Guide](https://docs.espressif.com/projects/esp-idf/en/stable/get-started/index.html)
 - [ESP32-S2 Getting Started Guide](https://docs.espressif.com/projects/esp-idf/en/latest/esp32s2/get-started/index.html)
 
+Once ESP-IDF is installed, build and flash from this folder:
+
+```sh
+idf.py set-target esp32
+idf.py -p PORT flash monitor
+```
+
 
 ## Example folder contents
 
 The project **hello_world** contains one source file in C language [hello_world_main.c](main/hello_world_main.c). The file is located in folder [main](main).
 
-ESP-IDF projects are built using CMake. The project build configuration is contained in `CMakeLists.txt` files that provide set of directives and instructions describing the project's source files and targets (executable, library, or both).
+ESP-IDF projects are built using CMake. The project build configuration is contained in `CMakeLists.txt` files that provide a set of directives and instructions describing the project's source files and targets (executable, library, or both).
 
 Below is short explanation of remaining files in the project folder.
 

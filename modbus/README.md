@@ -3,6 +3,8 @@
 This PlatformIO project polls one holding register from a Modbus RTU slave over
 an RS-485 transceiver.
 
+This project is part of the [esp8266-examples](../README.md) collection.
+
 ## Default settings
 
 - Slave address: `1`
@@ -19,5 +21,15 @@ Connect ESP8266 TX to the transceiver DI, RX to RO, and connect DE and /RE
 together to the configured direction pin. Connect A-to-A, B-to-B, and share
 ground between the devices. Use a suitable 3.3 V-compatible RS-485 transceiver.
 
-Build and upload with PlatformIO. Open the serial monitor at `115200` baud to
-see each register value or a Modbus error code.
+## Build and upload
+
+Build and upload with PlatformIO (the `ModbusMaster` library dependency is
+installed automatically from `platformio.ini`):
+
+```sh
+pio run --target upload
+pio device monitor --baud 115200
+```
+
+Open the serial monitor at `115200` baud to see each register value or a
+Modbus error code.
