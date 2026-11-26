@@ -22,16 +22,22 @@
   https://docs.arduino.cc/built-in-examples/basics/Blink/
 */
 
+#include <Arduino.h>
+
 // the setup function runs once when you press reset or power the board
 void setup() {
   // initialize digital pin LED_BUILTIN as an output.
   pinMode(LED_BUILTIN, OUTPUT);
+  // initialize serial communication
+  Serial.begin(9600);
 }
 
 // the loop function runs over and over again forever
 void loop() {
   digitalWrite(LED_BUILTIN, HIGH);  // change state of the LED by setting the pin to the HIGH voltage level
+  Serial.println("LED is ON");      // print message to the serial monitor
   delay(2000);                      // wait for a second
   digitalWrite(LED_BUILTIN, LOW);   // change state of the LED by setting the pin to the LOW voltage level
+  Serial.println("LED is OFF");     // print message to the serial monitor
   delay(2000);                      // wait for a second
 }
